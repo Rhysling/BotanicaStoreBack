@@ -32,7 +32,7 @@ SELECT
 	ps.SortOrder,
 	{plantId} AS PlantId,
 	pp.Price,
-	isnull(pp.IsAvailable, 0) AS IsAvailable
+	ifnull(pp.IsAvailable, 0) AS IsAvailable
 
 FROM
 	PotSizes ps
